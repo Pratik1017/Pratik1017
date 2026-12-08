@@ -4,14 +4,14 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=800&color=38BDF8&center=true&vCenter=true&width=900&height=50&lines=%F0%9F%A4%96+Building+RAG+%26+Multi-Agent+AI+Systems;%E2%9A%A1+LangGraph+%E2%80%A2+MCP+%E2%80%A2+LangChain+%E2%80%A2+Pinecone;%F0%9F%9A%80+Shipping+ML+with+Docker+%E2%80%A2+FastAPI+%E2%80%A2+AWS;%F0%9F%93%8A+Turning+Data+into+Business+Impact" alt="typing"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:6366F1,100:A855F7&height=280&section=header&text=Pratik%20Deshmukh&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Junior%20AI%20%2F%20ML%20Engineer&descSize=26&descAlignY=58" alt="Pratik Deshmukh - Junior AI / ML Engineer"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-22c55e?style=for-the-badge&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/ROLE-AI%20%2F%20ML%20ENGINEER-6366f1?style=for-the-badge&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/LOCATION-PUNE%20%7C%20RELOCATE-f97316?style=for-the-badge&labelColor=0d1117"/>
-  <img src="https://komarev.com/ghpvc/?username=Pratik1017&label=VIEWS&color=a855f7&style=for-the-badge&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/GenAI-6366F1?style=for-the-badge&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/Agentic_AI-A855F7?style=for-the-badge&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/RAG-0EA5E9?style=for-the-badge&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/MLOps-EC4899?style=for-the-badge&labelColor=0d1117"/>
 </p>
 
 <p align="center">
