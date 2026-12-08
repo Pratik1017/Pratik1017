@@ -1,6 +1,6 @@
 <!-- ============================ HEADER ============================ -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0EA5E9,50:6366F1,100:A855F7&height=260&section=header&text=Pratik%20Deshmukh&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Junior%20AI%20%2F%20ML%20Engineer%20%E2%80%A2%20GenAI%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20MLOps&descSize=20&descAlignY=60" alt="header"/>
+  <img width="100%" src="assets/header.svg" alt="Pratik Deshmukh - Junior AI / ML Engineer"/>
 </p>
 
 <p align="center">
@@ -291,7 +291,7 @@ Savitribai Phule Pune University<br/><br/>
 </p>
 
 <!-- ============================ SNAKE ============================ -->
-<!-- Needs .github/workflows/snake.yml. Appears after the workflow runs once. -->
+<!-- Needs .github/workflows/snake.yml (included). Appears after the workflow runs once. -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pratik1017/Pratik1017/output/github-snake-dark.svg"/>
